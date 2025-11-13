@@ -3,6 +3,7 @@
 // -------------------------
 const skills = document.querySelectorAll('.skill'); // All skill buttons
 const projects = document.querySelectorAll('.project'); // All project sections
+const scroll_down = document.querySelectorAll('.scroll_down'); // Scroll down new layers showing up
 
 skills.forEach(skill => {
   skill.addEventListener('click', () => {
@@ -19,3 +20,5 @@ skills.forEach(skill => {
     });
   });
 });
+
+
